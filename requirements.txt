@@ -1,0 +1,11 @@
+# Path Finding Visualizer - Python Requirements
+# This file is for running a local HTTP server to serve the project
+
+# No external Python packages required
+# The project runs with Python's built-in http.server module
+
+# To run the project:
+# python -m http.server 3000
+
+# Note: This is a pure frontend JavaScript project
+# All dependencies are loaded via CDN or included in the project files

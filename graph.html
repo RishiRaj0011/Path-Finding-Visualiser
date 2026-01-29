@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Graph Pathfinding Visualizer</title>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar top-navbar">
+      <div class="title-center">
+        <h1>GRAPH PATHFINDING VISUALIZER</h1>
+      </div>
+      <div class="nav-right">
+        <button class="outline-btn" onclick="window.location.href='index.html'">
+          ← Back to Grid Mode
+        </button>
+      </div>
+    </nav>
+
+    <!-- Graph Controls -->
+    <nav class="navbar control-navbar">
+      <div class="graph-nav-controls">
+        <div class="left-section">
+          <div class="tool-group">
+            <button class="graph-tool-btn active" onclick="setGraphTool('node')" id="node-tool">
+              Add Node
+            </button>
+            <button class="graph-tool-btn" onclick="setGraphTool('edge')" id="edge-tool">
+              Connect Nodes
+            </button>
+            <button class="graph-tool-btn" onclick="setGraphTool('freehand')" id="freehand-tool">
+              Draw Road
+            </button>
+            <button class="graph-tool-btn" onclick="setGraphTool('source')" id="source-tool">
+              Set Source
+            </button>
+            <button class="graph-tool-btn" onclick="setGraphTool('target')" id="target-tool">
+              Set Target
+            </button>
+          </div>
+          
+          <div class="weight-control">
+            <label for="edge-weight">Weight:</label>
+            <input type="number" id="edge-weight" value="1" min="1" max="99">
+            <label class="checkbox-label">
+              <input type="checkbox" id="auto-weight" checked onchange="toggleWeightMode()"> Auto Calculate
+            </label>
+          </div>
+        </div>
+        
+        <div class="center-section">
+          <div class="algorithm-selector">
+            <label for="graph-algorithm">Algorithm:</label>
+            <select id="graph-algorithm">
+              <option value="dijkstra">Dijkstra's Algorithm</option>
+              <option value="bfs">Breadth First Search</option>
+              <option value="dfs">Depth First Search</option>
+              <option value="astar">A* Search</option>
+            </select>
+          </div>
+          
+          <button class="action-btn run-btn" onclick="runGraphAlgorithm()">
+            Run Algorithm
+          </button>
+        </div>
+        
+        <div class="right-section">
+          <button class="action-btn" onclick="clearVisualization()" style="background-color: #FF9800; color: white;">
+            Clear Result
+          </button>
+          
+          <button class="action-btn clear-btn" onclick="clearGraph()">
+            Clear Map
+          </button>
+          
+          <button class="action-btn" onclick="generateSampleMap()" style="background-color: #9C27B0; color: white;">
+            Sample Map
+          </button>
+          
+          <div class="graph-stats">
+            <span>Places: <span id="node-count">0</span></span>
+            <span>Roads: <span id="edge-count">0</span></span>
+            <span>Total Distance: <span id="total-distance">0</span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Graph Canvas -->
+    <div class="graph-main-container">
+      <div class="graph-canvas" id="graph-canvas">
+        <!-- Nodes and edges will be created here -->
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div id="algorithm-stats">
+        Click "Add Node" to create nodes, then "Add Edge" to connect them. Set source and target nodes, then run an algorithm.
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.3.1/gsap.min.js"></script>
+    <script src="./graph_functions.js"></script>
+  </body>
+</html>
