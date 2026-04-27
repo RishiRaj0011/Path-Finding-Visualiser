@@ -55,7 +55,12 @@ Built entirely with vanilla JavaScript, HTML, and CSS3 — no frameworks, no lib
 
 ## 📸 Screenshots
 
-> Add screenshots manually after running the project locally.
+> <img width="960" height="440" alt="Screenshot 2026-04-27 132636" src="https://github.com/user-attachments/assets/a41eabe1-7277-4f36-9164-8b464b402e81" />
+<img width="959" height="439" alt="Screenshot 2026-04-27 132459" src="https://github.com/user-attachments/assets/baa088bf-8107-43c7-ad9a-a92d89c5719f" />
+<img width="960" height="441" alt="Screenshot 2026-04-27 132622" src="https://github.com/user-attachments/assets/2063fd33-4e61-4dc8-a5e4-c5c0ec4fcdc4" />
+
+
+
 
 ---
 
